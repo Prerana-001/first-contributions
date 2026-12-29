@@ -10526,7 +10526,7 @@ Learning to open source
 - [Manan Kaushal](https://github.com/MananKaushalDA) - Just wanted to fill up my contributions for Dec and learn how to do it
 ⁠ - [Jyoti Kesari](https://github.com/Jyotikesari) - My first open-source contribution! ⁠
 - [Tahir Hassan (tahirdotdev)](https://github.com/tahirdotdev-tdd) - Hi everyone! This is my first ever open-source contribution, and I'm happy about it.
-- [Prerana](https://github.com/Prerana-001)
+- [Preranaaaaa](https://github.com/ha-001)
 - [Devansh jain](https://github.com/devanshjaincampaign-tech) - My first open-source contribution!
 - [Ahmed Hossam](https://github.com/ahmed013python) - My first open-source contribution!
 - [Mohammad Abubakkar](https://github.com/abbubakkar576) - My first open source contribution
