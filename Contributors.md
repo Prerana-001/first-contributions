@@ -10541,6 +10541,7 @@ Learning to open source
 -[Reetika] 
 - [Abhishek Kumar Singh](https://github.com/abhisingh7781840010-bit)
 - [Yashodhan Suryawanshi](https://github.com/yash225153)
+- [Prerana]
 - [Vaishnavi Marihal](https://github.com/Vaishnavi-Marihal)
 - {DIVAHAR P}[https://github.com/Divahar2507] - i started my first journey at 23/12/2026
 - [Sakshi Sidana](https://github.com/sakshisidana57-commits)
